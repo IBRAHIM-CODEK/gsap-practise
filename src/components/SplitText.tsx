@@ -23,7 +23,7 @@ const SplitTextComp = () => {
         y: 0,
         rotate: 0,
         duration: 1,
-        ease: "elastic.out",
+        ease: "back.out",
         stagger: 0.05,
       },
     );
@@ -39,7 +39,7 @@ const SplitTextComp = () => {
         y: 0,
         rotate: 0,
         duration: 1,
-        ease: "elastic.out",
+        ease: "back.out",
         stagger: 0.05,
         scrollTrigger: {
           trigger: ".box2",
@@ -66,8 +66,8 @@ const SplitTextComp = () => {
         stagger: 0.05,
         scrollTrigger: {
           trigger: ".box1",
-          start: "top 80%",
-          end: "bottom 80%",
+          start: "top 50%",
+          end: "bottom 50%",
           scrub: 1,
           markers: true,
         },
@@ -79,11 +79,11 @@ const SplitTextComp = () => {
         scale: 0,
       },
       {
-        scale: 1,
+        scale: 2,
         scrollTrigger: {
           trigger: ".box1",
-          start: "top 80%",
-          end: "bottom 60%",
+          start: "top 50%",
+          end: "bottom 50%",
           scrub: 1,
           markers: true,
         },
@@ -107,7 +107,7 @@ const SplitTextComp = () => {
             consequatur sed eum. Repellat, aperiam?
           </h1>
         </div>
-        <div className="circle w-screen h-screen absolute rounded-full bg-amber-100 inset-0 z-[-10]"></div>
+        <div className="circle w-screen h-screen absolute rounded-full bg-red-100 inset-0 z-[-10]"></div>
       </div>
       <div className="box2 p-5 w-screen h-screen ">
         <h1 className="text-3xl t2">

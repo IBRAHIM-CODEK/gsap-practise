@@ -41,18 +41,6 @@ const HorizontalPinSplitText = () => {
             ref={section}
             className="w-full h-screen w-full p-5 flex items-center justify-center relative"
           >
-            <div
-              className=" opacity-70 h-10 w-10 rounded-full bg-amber-300 absolute inset-x-0 top-10 z-[-10]"
-              data-speed="0.2"
-            ></div>
-            <div
-              data-speed="0.6"
-              className="opacity-85 h-30 w-30 rounded-full bg-indigo-300 absolute inset-x-0 top-30 z-[-7]"
-            ></div>
-            <div
-              data-speed="0.7"
-              className="opacity-95 h-80 w-80 rounded-full bg-green-300 absolute inset-x-0 top-200 z[-1]"
-            ></div>
             <h1 className="t text-3xl text-gray-300" data-speed="0.8">
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque amet vel ducimus
               voluptatum, eius ipsa blanditiis deleniti in, quas iusto et quam magnam ab est cum,
