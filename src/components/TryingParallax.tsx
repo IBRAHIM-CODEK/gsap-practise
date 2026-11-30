@@ -18,19 +18,13 @@ const TryingParallax = () => {
       smooth: 1,
       effects: true,
     });
-    gsap.fromTo(
-      ".arrowUp",
-      {
-        y: -10,
-      },
-      {
-        y: 0,
-        duration: 1,
-        ease: "power1.inOut",
-        repeat: -1,
-        yoyo: true,
-      },
-    );
+    gsap.from(".arrowUp", {
+      y: -10,
+      duration: 1,
+      ease: "power1.inOut",
+      repeat: -1,
+      yoyo: true,
+    });
     gsap.from(splitText.words, {
       yPercent: "100",
       ease: "power2.inOut",
