@@ -2,4 +2,16 @@
 
 @theme {
   --font-sans: "BBH Bogle", sans-serif;
+  --font-Bitcount: "Bitcount Single", system-ui;
+}
+@layer components {
+  .primary-orange {
+    @apply bg-linear-60 from-orange-400 via-orange-500 to-orange-300;
+  }
+  .btn-primary {
+    @apply bg-linear-60 from-orange-400 via-orange-500 to-orange-300 outline-none text-white rounded-full font-Bitcount p-4 cursor-pointer;
+  }
+  .text-primary-orange {
+    @apply bg-linear-60 from-orange-400 via-orange-500 to-orange-300 outline-none text-transparent bg-clip-text;
+  }
 }
