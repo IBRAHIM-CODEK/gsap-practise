@@ -1,11 +1,9 @@
-import EaseShowCase from "./components/easeShowCase";
-import MouseTrackingAnimation from "./components/MouseTrackingAnimation";
-import ScrollSnap from "./components/ScrollSnap";
+import AnimatedProgressBar from "./components/AnimatedProgressBar";
 
 function App() {
   return (
     <div>
-      <EaseShowCase />
+      <AnimatedProgressBar />
     </div>
   );
 }
