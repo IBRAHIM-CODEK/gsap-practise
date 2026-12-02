@@ -10,7 +10,7 @@ const MenuOpeningAnimation = () => {
   const handleClick = contextSafe(() => {
     setOpen(true);
     tweenref.current = gsap
-      .timeline({ defaults: { duration: 1, ease: "back.out" } })
+      .timeline({ defaults: { duration: 1, ease: "power4.inOut" } })
       .to(".btn", {
         width: 1000,
         transformOrigin: "left center",
@@ -20,10 +20,13 @@ const MenuOpeningAnimation = () => {
         {
           y: -10,
           transformOrigin: "top center",
+          scaleY: 0,
         },
         {
           y: 0,
           opacity: 1,
+          delay: 0.1,
+          scaleY: 1,
         },
         "<",
       )
@@ -39,6 +42,16 @@ const MenuOpeningAnimation = () => {
           stagger: 0.2,
         },
         "<",
+      )
+      .fromTo(
+        ".divider",
+        {
+          scaleX: 0,
+        },
+        {
+          scaleX: 1,
+        },
+        "-=1",
       );
   });
 
@@ -54,15 +67,15 @@ const MenuOpeningAnimation = () => {
                 tweenref.current.reverse();
               }
         }
-        className="btn cursor-pointer rounded-full p-4 text-xl text-center flex items-center justify-center font-bold bg-green-500 outline-none"
+        className="btn cursor-pointer rounded-full p-4 text-xl text-center flex items-center justify-center font-bold bg-linear-60 from-pink-400 via-pink-500 to-pink-200 outline-none"
       >
         {!open ? <Menu /> : <X />}
       </button>
-      <div className="w-[1000px] h-fit bg-green-500 opacity-0 modal rounded-2xl flex flex-col p-4 items-center gap-2">
+      <div className="w-[1000px] h-fit bg-linear-60 from-pink-400 via-pink-500 to-pink-200 opacity-0 modal rounded-2xl flex flex-col p-4 items-center gap-2">
         {links.map((link) => (
           <>
-            <p className="text-2xl modal-text">{link}</p>
-            <hr className="w-full h-1 opacity-50 modal-text" />
+            <p className="text-5xl modal-text font-Bitcount">{link}</p>
+            <hr className="w-full h-1 opacity-50 divider" />
           </>
         ))}
       </div>
