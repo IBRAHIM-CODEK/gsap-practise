@@ -1,11 +1,18 @@
 import { useRef, useState } from "react";
-import { useGSAP, gsap } from "../lib/gsapRegistered";
+import { useGSAP, gsap, SplitText } from "../lib/gsapRegistered";
 import { Menu, X } from "lucide-react";
 
 const MenuOpeningAnimation = () => {
   const links = ["Home", "About", "Contacts"];
   const [open, setOpen] = useState(false);
   const tweenref = useRef(null);
+  const charsTween = useRef(null);
+  useGSAP(() => {
+    charsTween.current = SplitText.create(".modal-text", {
+      type: "chars",
+      mask: "chars",
+    });
+  });
   const { contextSafe } = useGSAP();
   const handleClick = contextSafe(() => {
     setOpen(true);
@@ -44,6 +51,17 @@ const MenuOpeningAnimation = () => {
         "<",
       )
       .fromTo(
+        charsTween.current.chars,
+        {
+          yPercent: 100,
+        },
+        {
+          yPercent: 0,
+          stagger: 0.02,
+        },
+        "-=1",
+      )
+      .fromTo(
         ".divider",
         {
           scaleX: 0,
@@ -51,7 +69,7 @@ const MenuOpeningAnimation = () => {
         {
           scaleX: 1,
         },
-        "-=1",
+        "<",
       );
   });
 
