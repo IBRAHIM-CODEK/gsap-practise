@@ -1,10 +1,11 @@
 import AnimatedProgressBar from "./components/AnimatedProgressBar";
 import GSAPButtonRevealAnimation from "./components/GSAPButtonRevealAnimation";
+import MenuOpeningAnimation from "./components/menuOpeningAnimation";
 
 function App() {
   return (
     <div>
-      <GSAPButtonRevealAnimation />
+      <MenuOpeningAnimation />
     </div>
   );
 }
