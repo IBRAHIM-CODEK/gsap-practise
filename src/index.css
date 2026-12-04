@@ -15,3 +15,6 @@
     @apply bg-linear-60 from-orange-400 via-orange-500 to-orange-300 outline-none text-transparent bg-clip-text;
   }
 }
+
+.text {
+}
