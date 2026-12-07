@@ -4,7 +4,7 @@ import { LogIn, Menu, User } from "lucide-react";
 
 export default function FixedButtonAnimation() {
   const container = useRef(null);
-  const tweenRef = useRef(null);
+  const tweenRef = useRef<any>(null);
   const open = useRef(false);
 
   const { contextSafe } = useGSAP(
