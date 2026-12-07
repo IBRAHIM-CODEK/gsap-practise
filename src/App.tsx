@@ -1,7 +1,4 @@
 import GSAPButtonRevealAnimation from "./components/GSAPButtonRevealAnimation";
-import MenuOpeningAnimation from "./components/menuOpeningAnimation";
-import SimpleScrollTrigger from "./components/SimpleScrollTrigger";
-import SplitTextAnimation from "./components/splittextAnimation";
 
 function App() {
   return (
@@ -9,8 +6,13 @@ function App() {
       <GSAPButtonRevealAnimation label={"Menu Button Reveal"} path={"/menu-btn-animation"} />
       <GSAPButtonRevealAnimation label={"Ease Showcase"} path={"/ease-showcase"} />
       <GSAPButtonRevealAnimation label={"Credits Split"} path={"/credits-split"} />
-      <GSAPButtonRevealAnimation label={"Features"} path={"/features"} />
       <GSAPButtonRevealAnimation label={"Smooth ScrollTrigger"} path={"/smooth-scrollTrigger"} />
+      <GSAPButtonRevealAnimation label={"Orange"} path={"/orange"} />
+      <GSAPButtonRevealAnimation label={"Animated Progress Bar"} path={"/animated-progressbar"} />
+      <GSAPButtonRevealAnimation label={"Scroll Snap"} path={"/scroll-snap"} />
+      <GSAPButtonRevealAnimation label={"GSAP Timeline"} path={"/gsap-timeline"} />
+      <GSAPButtonRevealAnimation label={"Card"} path={"/card"} />
+      <GSAPButtonRevealAnimation label={"Fixed Button Reveal"} path={"/fixed-button-reveal"} />
     </div>
   );
 }

@@ -26,6 +26,34 @@ export const router = createBrowserRouter([
     lazy: () => import("./Features").then((m) => ({ Component: m.default })),
   },
   {
+    path: "/orange",
+    lazy: () => import("./Orange").then((m) => ({ Component: m.default })),
+  },
+  {
+    path: "/animated-progressbar",
+    lazy: () => import("./AnimatedProgressBar").then((m) => ({ Component: m.default })),
+  },
+  {
+    path: "/scroll-snap",
+    lazy: () => import("./ScrollSnap").then((m) => ({ Component: m.default })),
+  },
+  {
+    path: "/horizontal-pin",
+    lazy: () => import("./HorizontalPinSplitText").then((m) => ({ Component: m.default })),
+  },
+  {
+    path: "/gsap-timeline",
+    lazy: () => import("./GSAPTimeline").then((m) => ({ Component: m.default })),
+  },
+  {
+    path: "/card",
+    lazy: () => import("./Card").then((m) => ({ Component: m.default })),
+  },
+  {
+    path: "/fixed-button-reveal",
+    lazy: () => import("./fixedButtonAnimation").then((m) => ({ Component: m.default })),
+  },
+  {
     path: "*",
     lazy: () => import("./NotFound").then((m) => ({ Component: m.default })),
   },
