@@ -54,6 +54,15 @@ export const router = createBrowserRouter([
     lazy: () => import("./fixedButtonAnimation").then((m) => ({ Component: m.default })),
   },
   {
+    path: "/split-text-reveal",
+    lazy: () => import("./SplitTextReveal").then((m) => ({ Component: m.default })),
+  },
+  {
+    path: "/continuous-text-reveal",
+    lazy: () =>
+      import("./RecreatingTheContinousTextAnimation").then((m) => ({ Component: m.default })),
+  },
+  {
     path: "*",
     lazy: () => import("./NotFound").then((m) => ({ Component: m.default })),
   },
