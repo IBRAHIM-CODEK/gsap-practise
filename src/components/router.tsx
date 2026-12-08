@@ -63,6 +63,14 @@ export const router = createBrowserRouter([
       import("./RecreatingTheContinousTextAnimation").then((m) => ({ Component: m.default })),
   },
   {
+    path: "/ball-bouncing-animation",
+    lazy: () => import("./BallBouncingAnimation").then((m) => ({ Component: m.default })),
+  },
+  {
+    path: "/randomized-dependency",
+    lazy: () => import("./RandomizedDependency").then((m) => ({ Component: m.default })),
+  },
+  {
     path: "*",
     lazy: () => import("./NotFound").then((m) => ({ Component: m.default })),
   },

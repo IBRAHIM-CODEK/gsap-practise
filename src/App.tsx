@@ -14,6 +14,11 @@ function App() {
       <GSAPButtonRevealAnimation label={"Card"} path={"/card"} />
       <GSAPButtonRevealAnimation label={"Fixed Button Reveal"} path={"/fixed-button-reveal"} />
       <GSAPButtonRevealAnimation label={"Split Text Reveal"} path={"/split-text-reveal"} />
+      <GSAPButtonRevealAnimation label={"Randomized Dependency"} path={"/randomized-dependency"} />
+      <GSAPButtonRevealAnimation
+        label={"Ball Bouncing Animation"}
+        path={"/ball-bouncing-animation"}
+      />
       <GSAPButtonRevealAnimation
         label={"Continuous Text Reveal"}
         path={"/continuous-text-reveal"}
