@@ -34,7 +34,7 @@ const GSAPButtonRevealAnimation = ({ label, path = "", onClick = null }: any) =>
       onClick={onClick ? onClick : handleClick}
       onMouseEnter={() => tlRef.current?.play()}
       onMouseLeave={() => tlRef.current?.reverse()}
-      className="relative font-Bitcount font-bold text-2xl border border-dashed border-white text-white cursor-pointer p-2"
+      className="relative font-Bitcount  text-2xl border border-dashed border-white text-white cursor-pointer p-2"
     >
       <span className="label-top block">{label}</span>
       <span aria-hidden="true" className="label-bottom absolute inset-0 top-2">

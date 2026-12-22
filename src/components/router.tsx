@@ -71,6 +71,10 @@ export const router = createBrowserRouter([
     lazy: () => import("./RandomizedDependency").then((m) => ({ Component: m.default })),
   },
   {
+    path: "/testing-hooks",
+    lazy: () => import("./TestingHooks").then((m) => ({ Component: m.default })),
+  },
+  {
     path: "*",
     lazy: () => import("./NotFound").then((m) => ({ Component: m.default })),
   },
