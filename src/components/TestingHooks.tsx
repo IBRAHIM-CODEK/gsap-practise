@@ -29,8 +29,8 @@ const TestingHooks = () => {
       <header
         className={`fixed left-1/2 z-50 flex -translate-x-1/2 items-center justify-between border px-6 py-4 text-white backdrop-blur transition-all duration-500 ${
           isScrolled
-            ? "top-4 w-[90%] max-w-4xl rounded-full border-green-500/40 bg-gray-900/80 shadow-lg"
-            : "top-0 w-full max-w-full rounded-none border-transparent bg-gray-900"
+            ? "top-2 w-[90%] max-w-4xl rounded-full border-green-500/40 bg-gray-900/80 shadow-lg"
+            : "top-2 w-full max-w-6xl rounded-full border-transparent bg-gray-900"
         }`}
       >
         <span className="font-bold">Logo</span>
