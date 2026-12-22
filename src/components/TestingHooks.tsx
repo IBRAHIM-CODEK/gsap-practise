@@ -57,6 +57,8 @@ const TestingHooks = () => {
           </h1>
         </div>
       </div>
+
+      <div className="flex h-screen w-full items-center justify-center"></div>
     </div>
   );
 };
